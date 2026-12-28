@@ -1,5 +1,5 @@
 {
-  "name": "ai-research-portfolio",
+  "name": "portfolio",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -40,5 +40,5 @@
   "devDependencies": {
     "typescript": "4.9.5"
   },
-  "homepage": "https://abdullahsattorovv.github.io/ai-research-portfolio"
+  "homepage": "https://abdullahsattorovv.github.io/portfolio"
 }

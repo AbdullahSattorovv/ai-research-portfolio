@@ -1,10 +1,10 @@
 # AI Research Portfolio
 
-[![React Portfolio CI](https://github.com/AbdullahSattorovv/ai-research-portfolio/actions/workflows/deploy.yml/badge.svg)](https://github.com/AbdullahSattorovv/ai-research-portfolio/actions/workflows/deploy.yml)
+[![React Portfolio CI](https://github.com/AbdullahSattorovv/portfolio/actions/workflows/deploy.yml/badge.svg)](https://github.com/AbdullahSattorovv/portfolio/actions/workflows/deploy.yml)
 
 Personal React portfolio application for **Abdullah Sattorov** (ML Engineer & AI Researcher) featuring animated navigation, project showcase, about section, and contact form.
 
-**[Live site](https://abdullahsattorovv.github.io/ai-research-portfolio/)**
+**[Live site](https://abdullahsattorovv.github.io/portfolio/)**
 
 ## Features
 
