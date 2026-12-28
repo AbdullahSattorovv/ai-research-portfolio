@@ -1,9 +1,11 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import Playground from './Playground';
+import Evidence from './Evidence';
 
 export default function Home() {
   return (
+    <>
     <div className="hero">
       <div>
         <h1>Machine learning you can measure and trust</h1>
@@ -15,5 +17,7 @@ export default function Home() {
       </div>
       <Playground />
     </div>
+    <Evidence />
+    </>
   );
 }
