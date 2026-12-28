@@ -91,3 +91,9 @@
     }
   }
 }
+
+.portfolio-page {
+  .project-search { display: block; margin: 0 0 20px 100px; width: min(420px, 70%); padding: 10px 14px; background: #181818; color: #fff; border: 1px solid #ffd700; border-radius: 4px; font-size: 14px; }
+  .btn + .btn { margin-left: 8px; }
+}
+@media screen and (max-width: 1200px) { .portfolio-page .project-search { margin-left: 20px; } }

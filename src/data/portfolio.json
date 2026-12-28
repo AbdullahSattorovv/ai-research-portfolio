@@ -1,6 +1,26 @@
 {
   "portfolio": [
     {
+      "cover": "/portfolio/shift.svg",
+      "title": "shiftwatch: Dataset Shift Detection",
+      "description": "Drift detectors and label-free accuracy estimation with a reproducible benchmark.",
+      "url": "https://github.com/AbdullahSattorovv/shiftwatch"
+    },
+    {
+      "cover": "/portfolio/handwriting.svg",
+      "title": "AI Handwriting Calculator",
+      "description": "CNN written in NumPy reads a handwritten sum in the browser. 98.59% on MNIST test digits.",
+      "url": "https://github.com/AbdullahSattorovv/ai-handwriting-calculator",
+      "demo": "https://abdullahsattorovv.github.io/ai-handwriting-calculator/"
+    },
+    {
+      "cover": "/portfolio/rps.svg",
+      "title": "RPS Opponent Modeling",
+      "description": "An online-learning ensemble that adapts to your Rock Paper Scissors habits.",
+      "url": "https://github.com/AbdullahSattorovv/rps-opponent-modeling",
+      "demo": "https://abdullahsattorovv.github.io/rps-opponent-modeling/"
+    },
+    {
       "cover": "/portfolio/medical-ai.svg",
       "title": "MedicalAI — Calibrated Clinical ML",
       "description": "Clinical tabular risk modeling with calibrated probabilities, subgroup performance audits, and a FastAPI inference endpoint.",

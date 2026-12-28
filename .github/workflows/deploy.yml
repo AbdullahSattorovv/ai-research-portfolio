@@ -1,0 +1,27 @@
+name: Test and deploy
+on:
+  push:
+    branches: [master]
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20", cache: npm }
+      - run: npm ci
+      - run: npm test -- --watchAll=false
+      - run: npm run build
+      - run: cd build && for r in about portfolio lab contact; do mkdir -p $r && cp index.html $r/; done && cp index.html 404.html
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: build }
+  deploy:
+    if: github.ref == 'refs/heads/master' && github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

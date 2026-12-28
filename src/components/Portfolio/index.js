@@ -3,9 +3,15 @@ import Loader from 'react-loaders';
 import AnimatedLetters from '../AnimatedLetters';
 import portfolioData from '../../data/portfolio.json';
 import './index.scss';
+import { search } from '../../lib/search';
 
 const Portfolio = () => {
   const [letterClass, setLetterClass] = useState('text-animate');
+
+  const [query, setQuery] = useState('');
+  const projects = query.trim()
+    ? search(portfolioData.portfolio, query).map((r) => r.doc)
+    : portfolioData.portfolio;
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -25,11 +31,20 @@ const Portfolio = () => {
             idx={15}
           />
         </h1>
+        <input
+          className="project-search"
+          type="search"
+          aria-label="Search projects"
+          placeholder="Search projects: try calibration or CNN"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+        />
         <div className="images-container">
-          {portfolioData.portfolio.map((project) => (
+          {projects.length === 0 && <p>No project matches that search.</p>}
+          {projects.map((project) => (
             <div className="image-box" key={project.url}>
               <img
-                src={project.cover}
+                src={process.env.PUBLIC_URL + project.cover}
                 className="portfolio-image"
                 alt={project.title}
               />
@@ -44,6 +59,11 @@ const Portfolio = () => {
                 >
                   View Repository
                 </a>
+                {project.demo && (
+                  <a className="btn" href={project.demo} target="_blank" rel="noopener noreferrer">
+                    Live demo
+                  </a>
+                )}
               </div>
             </div>
           ))}

@@ -8,7 +8,6 @@ import {
   faGithub,
   faYoutube, 
   faTelegram, 
-  faSkype,
 } from '@fortawesome/free-brands-svg-icons'
 import {
   faHome,
@@ -17,6 +16,7 @@ import {
   faSuitcase,
   faBars,
   faClose,
+  faFlask,
 } from '@fortawesome/free-solid-svg-icons'
 import { Link, NavLink } from 'react-router-dom'
 
@@ -37,6 +37,7 @@ const Sidebar = () => {
           exact="true"
           activeclassname="active"
           to="/"
+          aria-label="Home page"
           onClick={() => setShowNav(false)}>
           <FontAwesomeIcon icon={faHome} color="#4d4d4e" />
         </NavLink>
@@ -44,6 +45,7 @@ const Sidebar = () => {
           activeclassname="active"
           className="about-link"
           to="/about"
+          aria-label="About page"
           onClick={() => setShowNav(false)}>
           <FontAwesomeIcon icon={faUser} color="#4d4d4e" />
         </NavLink>
@@ -51,14 +53,19 @@ const Sidebar = () => {
           activeclassname="active"
           className="portfolio-link"
           to="/portfolio"
+          aria-label="Portfolio page"
           onClick={() => setShowNav(false)}
         >
           <FontAwesomeIcon icon={faSuitcase} color="#4d4d4e" />
+        </NavLink>
+        <NavLink className="lab-link" to="/lab" aria-label="AI Lab" onClick={() => setShowNav(false)}>
+          <FontAwesomeIcon icon={faFlask} color="#4d4d4e" />
         </NavLink>
         <NavLink
           activeclassname="active"
           className="contact-link"
           to="/contact"
+          aria-label="Contact page"
           onClick={() => setShowNav(false)}
         >
           <FontAwesomeIcon icon={faEnvelope} color="#4d4d4e" />
@@ -73,6 +80,7 @@ const Sidebar = () => {
       <ul>
         <li>
           <a
+            aria-label="LinkedIn"
             href="https://www.linkedin.com/in/abdullah-s-97ba17285"
             target="_blank"
             rel="noreferrer"
@@ -86,6 +94,7 @@ const Sidebar = () => {
         </li>
         <li>
           <a
+            aria-label="GitHub"
             href="https://github.com/AbdullahSattorovv"
             target="_blank"
             rel="noreferrer"
@@ -99,6 +108,7 @@ const Sidebar = () => {
         </li>
         <li>
           <a
+            aria-label="YouTube"
             href="https://youtube.com/@ProAIdeveloper?si=7HoP7h_b6vJAnAO1"
             rel="noreferrer"
             target="_blank"
@@ -112,22 +122,13 @@ const Sidebar = () => {
         </li> 
         <li>
           <a
+            aria-label="Telegram"
             href="https://t.me/profprogrammers"
             target="_blank"
             rel="noreferrer"
           >
             <FontAwesomeIcon
               icon={faTelegram}
-              color="#4d4d4e"
-              className="anchor-icon"
-            />
-          </a>
-        </li>
-
-        <li>
-          <a href="https://join.skype.com/tryLsS58a8MA" rel="noreferrer" target="_blank">
-            <FontAwesomeIcon
-              icon={faSkype}
               color="#4d4d4e"
               className="anchor-icon"
             />

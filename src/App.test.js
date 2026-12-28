@@ -42,3 +42,12 @@ test('renders portfolio route with real ML projects', () => {
     screen.getByRole('img', { name: /Self-Driving Car Neural Simulation/i })
   ).toHaveAttribute('src', '/portfolio/autonomous-simulation.svg');
 });
+
+test('AI lab renders live metrics', () => {
+  render(
+    <MemoryRouter initialEntries={['/lab']}>
+      <App />
+    </MemoryRouter>
+  );
+  expect(screen.getByText(/calibration error/i)).toBeInTheDocument();
+});
