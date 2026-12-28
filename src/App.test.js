@@ -10,12 +10,12 @@ test('renders the home route with the full name and portfolio links', () => {
   );
 
   expect(
-    screen.getByRole('heading', { level: 1, name: /hi, i'm abdullah sattorov/i })
+    screen.getByRole('heading', { level: 1, name: /machine learning you can measure/i })
   ).toBeInTheDocument();
   expect(
     screen.getByRole('link', { name: /view selected work/i })
   ).toHaveAttribute('href', '/portfolio');
-  expect(screen.getByRole('link', { name: /^contact$/i })).toHaveAttribute(
+  expect(screen.getAllByRole('link', { name: /^contact$/i })[0]).toHaveAttribute(
     'href',
     '/contact'
   );

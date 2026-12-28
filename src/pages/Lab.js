@@ -1,7 +1,5 @@
 import { useMemo, useState } from 'react';
-import Loader from 'react-loaders';
-import { makeData, reliability, conformal } from '../../lib/calibration';
-import './index.scss';
+import { makeData, reliability, conformal } from '../lib/calibration';
 
 const calib = makeData(2000, 1);
 const test = makeData(2000, 2);
@@ -18,8 +16,8 @@ const Lab = () => {
 
   return (
     <>
-      <div className="container portfolio-page lab-page">
-        <h1 className="page-title">AI Lab</h1>
+      <div className="lab">
+        <h1>AI Lab</h1>
         <div className="lab">
           <p>
             This classifier is overconfident. Raise the temperature until the
@@ -51,7 +49,6 @@ const Lab = () => {
           </ul>
         </div>
       </div>
-      <Loader type="pacman" />
     </>
   );
 };

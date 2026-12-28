@@ -1,24 +1,13 @@
-import { useEffect, useRef, useState } from 'react';
-import Loader from 'react-loaders';
+import { useRef, useState } from 'react';
 import emailjs from '@emailjs/browser';
-import AnimatedLetters from '../AnimatedLetters';
-import './index.scss';
 
 const EMAILJS_SERVICE_ID = process.env.REACT_APP_EMAILJS_SERVICE_ID || '';
 const EMAILJS_TEMPLATE_ID = process.env.REACT_APP_EMAILJS_TEMPLATE_ID || '';
 const EMAILJS_PUBLIC_KEY = process.env.REACT_APP_EMAILJS_PUBLIC_KEY || '';
 
 const Contact = () => {
-  const [letterClass, setLetterClass] = useState('text-animate');
   const [statusMessage, setStatusMessage] = useState('');
   const form = useRef(null);
-
-  useEffect(() => {
-    const timeout = setTimeout(() => {
-      setLetterClass('text-animate-hover');
-    }, 3000);
-    return () => clearTimeout(timeout);
-  }, []);
 
   const sendEmail = (e) => {
     e.preventDefault();
@@ -55,15 +44,9 @@ const Contact = () => {
 
   return (
     <>
-      <div className="container contact-page">
+      <div className="contact-page">
         <div className="text-zone">
-          <h1>
-            <AnimatedLetters
-              letterClass={letterClass}
-              strArray={['C', 'o', 'n', 't', 'a', 'c', 't', ' ', 'm', 'e']}
-              idx={15}
-            />
-          </h1>
+          <h1>Contact me</h1>
           <p>
             Open to ML Engineer and AI Researcher roles as well as applied AI
             engineering collaborations. Reach out using the form below or
@@ -112,7 +95,7 @@ const Contact = () => {
                   ></textarea>
                 </li>
                 <li>
-                  <input type="submit" className="flat-button" value="SEND" />
+                  <input type="submit" className="button" value="Send message" />
                 </li>
               </ul>
             </form>
@@ -120,7 +103,6 @@ const Contact = () => {
           </div>
         </div>
       </div>
-      <Loader type="pacman" />
     </>
   );
 };
