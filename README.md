@@ -1,18 +1,25 @@
-# AI/ML portfolio
+# Developer Portfolio (React)
 
-[![Test and deploy](https://github.com/AbdullahSattorovv/ai-ml-portfolio/actions/workflows/deploy.yml/badge.svg)](https://github.com/AbdullahSattorovv/ai-ml-portfolio/actions/workflows/deploy.yml)
+[![React Portfolio CI](https://github.com/AbdullahSattorovv/react-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/AbdullahSattorovv/react-portfolio/actions/workflows/ci.yml)
 
-Portfolio of Abdullah Sattorov, ML engineer and AI researcher. **[Open the site](https://abdullahsattorovv.github.io/ai-ml-portfolio/)**
+Personal React portfolio application for **Abdullah Sattorov** (ML Engineer & AI Researcher) featuring animated navigation, project showcase, about section, and contact form.
 
 ## Features
-- **Calibration lab:** temperature scaling, reliability diagram and split conformal prediction, computed live on synthetic data.
-- **Project search:** BM25 ranking in the browser, with no server or API key.
-- **Selected work:** project summaries with links to source and demos.
 
-## Develop
+- **Home & About Routes**: Animated introduction and ML/AI engineering background.
+- **Portfolio Showcase (`/portfolio`)**: Dynamic project cards loaded from `src/data/portfolio.json` linking directly to ML/AI repositories.
+- **Contact Form (`/contact`)**: Supports EmailJS when `REACT_APP_EMAILJS_*` environment variables are configured, with automatic `mailto:` fallback.
+
+## Local Development
+
 ```bash
-npm ci
-npm run dev
-npm test
+npm install
+npm start
+```
+
+## Testing & Production Build
+
+```bash
+npm test -- --watchAll=false
 npm run build
 ```
