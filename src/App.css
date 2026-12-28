@@ -50,3 +50,13 @@ nav a:hover .i-contact { transform:translate(3px,-3px); }
 @keyframes enter { from { opacity:0; } }
 @media (max-width:760px) { .hero { grid-template-columns:1fr; } nav span { display:none; } }
 @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; } }
+
+.filters { margin-top:14px; }
+.result { color:var(--ink); border-left:3px solid var(--amber); padding-left:12px; }
+small { display:block; color:var(--soft); font-size:.85rem; }
+.evidence { margin-top:72px; }
+.evidence h2 { font-size:1.7rem; margin-bottom:0; }
+.evidence dl > div { display:grid; grid-template-columns:1fr 2fr; gap:8px 32px; padding:18px 0; border-top:1px solid var(--line); }
+.evidence dt { font-weight:600; }
+.evidence dd { margin:0; }
+@media (max-width:760px) { .evidence dl > div { grid-template-columns:1fr; } }

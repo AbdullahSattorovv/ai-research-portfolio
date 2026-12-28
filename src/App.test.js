@@ -62,3 +62,14 @@ test('project search matches partial words', () => {
   expect(screen.getByText(/MedicalAI/)).toBeInTheDocument();
   expect(screen.queryByText(/Flappy/)).not.toBeInTheDocument();
 });
+
+test('area filter narrows the project list', () => {
+  render(
+    <MemoryRouter initialEntries={['/portfolio']}>
+      <App />
+    </MemoryRouter>
+  );
+  fireEvent.click(screen.getByRole('button', { name: 'Systems' }));
+  expect(screen.getByText(/FastAPI ML Inference Service/)).toBeInTheDocument();
+  expect(screen.queryByText(/Flappy/)).not.toBeInTheDocument();
+});
