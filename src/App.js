@@ -7,6 +7,8 @@ import Contact from './components/Contact';
 import Portfolio from './components/Portfolio';
 import Lab from './components/Lab';
 
+import './theme.scss';
+
 function App() {
   return (
     <>

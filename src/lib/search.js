@@ -9,8 +9,8 @@ export function search(docs, query, k1 = 1.5, b = 0.75) {
     .map((doc, i) => {
       let score = 0;
       for (const q of terms) {
-        const df = toks.filter((t) => t.includes(q)).length;
-        const tf = toks[i].filter((w) => w === q).length;
+        const df = toks.filter((t) => t.some((w) => w.startsWith(q))).length;
+        const tf = toks[i].filter((w) => w.startsWith(q)).length;
         if (!tf) continue;
         const idf = Math.log(1 + (docs.length - df + 0.5) / (df + 0.5));
         score += (idf * tf * (k1 + 1)) / (tf + k1 * (1 - b + (b * toks[i].length) / avg));

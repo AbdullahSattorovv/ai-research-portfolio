@@ -74,7 +74,7 @@
       padding: 0 18px;
       height: 36px;
       line-height: 34px;
-      border: 2px solid #ffd700;
+      border: 2px solid #4fd1c5;
       border-radius: 4px;
       font-size: 12px;
       color: #fff;
@@ -85,15 +85,15 @@
       transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
 
       &:hover {
-        background: #ffd700;
-        color: #022c43;
+        background: #4fd1c5;
+        color: #0b1426;
       }
     }
   }
 }
 
 .portfolio-page {
-  .project-search { display: block; margin: 0 0 20px 100px; width: min(420px, 70%); padding: 10px 14px; background: #181818; color: #fff; border: 1px solid #ffd700; border-radius: 4px; font-size: 14px; }
+  .project-search { display: block; margin: 0 0 20px 100px; width: min(420px, 70%); padding: 10px 14px; background: #070e1c; color: #fff; border: 1px solid #4fd1c5; border-radius: 4px; font-size: 14px; }
   .btn + .btn { margin-left: 8px; }
 }
 @media screen and (max-width: 1200px) { .portfolio-page .project-search { margin-left: 20px; } }

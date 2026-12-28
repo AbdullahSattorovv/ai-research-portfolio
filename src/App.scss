@@ -1,12 +1,7 @@
-$primary-color: #ffd700;
+$primary-color: #4fd1c5;
 
 @import 'animate.css';
 @import '~loaders.css/src/animations/pacman.scss';
-
-@font-face {
-  font-family: 'Helvetica Neue';
-  src: url('./assets/fonts/helvetica-neu.ttf') format('truetype');
-}
 
 @font-face {
   font-family: 'La Bella Aurore';
@@ -20,7 +15,7 @@ $primary-color: #ffd700;
 
 input,
 textarea {
-  font-family: 'Helvetica Neue';
+  font-family: system-ui, sans-serif;
 }
 
 .loader-active {

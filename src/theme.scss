@@ -1,0 +1,27 @@
+/* Loaded last: scrolling, contrast and small-screen fixes. */
+body { overflow-x: hidden; overflow-y: auto; }
+.container.portfolio-page { position: relative; top: 0; height: auto; min-height: 100vh; overflow: visible; }
+.nav-bar nav a, .nav-bar ul li a { color: #8b9bb8; }
+.contact-page .contact-form {
+  label { color: #b8c5dc; font-size: 12px; }
+  input, textarea { color: #fff; background: #16243f; }
+  input::placeholder, textarea::placeholder { color: #8b9bb8; }
+  input[type='submit'] { color: #4fd1c5; border: 1px solid #4fd1c5; background: transparent; }
+  input[type='submit']:hover { color: #0b1426; background: #4fd1c5; }
+}
+.project-search::placeholder { color: #8b9bb8; }
+.portfolio-page .image-box .btn { margin-right: 8px; margin-left: 0; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid #4fd1c5; outline-offset: 2px; }
+@media screen and (min-width: 1201px) { .nav-bar { position: fixed; } }
+@media screen and (max-width: 1200px) {
+  .stage-cube-cont { display: none; }
+  .nav-bar nav a { color: #e6edf8; font-size: 20px; }
+  .container.portfolio-page { width: 100%; padding: 0 20px 40px; }
+  .container.portfolio-page h1.page-title { margin: 30px 0 40px 20px; }
+  .portfolio-page .images-container, .portfolio-page .project-search, .lab-page .lab { margin-left: 0; margin-right: 0; }
+}
+@media screen and (max-width: 700px) {
+  .portfolio-page .project-search { width: 100%; box-sizing: border-box; }
+  .container.portfolio-page .image-box { flex-basis: 100%; max-width: 100%; height: 300px; }
+}
+@media (prefers-reduced-motion: reduce) { .cubespinner { animation: none; } }

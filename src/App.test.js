@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, fireEvent } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import App from './App';
 
@@ -50,4 +50,15 @@ test('AI lab renders live metrics', () => {
     </MemoryRouter>
   );
   expect(screen.getByText(/calibration error/i)).toBeInTheDocument();
+});
+
+test('project search matches partial words', () => {
+  render(
+    <MemoryRouter initialEntries={['/portfolio']}>
+      <App />
+    </MemoryRouter>
+  );
+  fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'calib' } });
+  expect(screen.getByText(/MedicalAI/)).toBeInTheDocument();
+  expect(screen.queryByText(/Flappy/)).not.toBeInTheDocument();
 });
