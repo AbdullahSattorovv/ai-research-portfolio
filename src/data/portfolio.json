@@ -4,45 +4,52 @@
       "cover": "/portfolio/shift.svg",
       "title": "shiftwatch: Dataset Shift Detection",
       "description": "Drift detectors and label-free accuracy estimation with a reproducible benchmark.",
-      "url": "https://github.com/AbdullahSattorovv/shiftwatch"
+      "url": "https://github.com/AbdullahSattorovv/shiftwatch",
+      "area": "Evaluation"
     },
     {
       "cover": "/portfolio/handwriting.svg",
       "title": "AI Handwriting Calculator",
-      "description": "CNN written in NumPy reads a handwritten sum in the browser. 98.59% on MNIST test digits.",
+      "description": "CNN written in NumPy reads a handwritten sum in the browser. 98.61% on MNIST test digits.",
       "url": "https://github.com/AbdullahSattorovv/ai-handwriting-calculator",
-      "demo": "https://abdullahsattorovv.github.io/ai-handwriting-calculator/"
+      "demo": "https://abdullahsattorovv.github.io/ai-handwriting-calculator/",
+      "area": "Applied models"
     },
     {
       "cover": "/portfolio/rps.svg",
       "title": "RPS Opponent Modeling",
       "description": "An online-learning ensemble that adapts to your Rock Paper Scissors habits.",
       "url": "https://github.com/AbdullahSattorovv/rps-opponent-modeling",
-      "demo": "https://abdullahsattorovv.github.io/rps-opponent-modeling/"
+      "demo": "https://abdullahsattorovv.github.io/rps-opponent-modeling/",
+      "area": "Applied models"
     },
     {
       "cover": "/portfolio/medical-ai.svg",
       "title": "MedicalAI — Calibrated Clinical ML",
       "description": "Clinical tabular risk modeling with calibrated probabilities, subgroup performance audits, and a FastAPI inference endpoint.",
-      "url": "https://github.com/AbdullahSattorovv/MedicalAI"
+      "url": "https://github.com/AbdullahSattorovv/MedicalAI",
+      "area": "Evaluation"
     },
     {
       "cover": "/portfolio/inference-service.svg",
       "title": "FastAPI ML Inference Service",
       "description": "Production-style async FastAPI + ONNX Runtime & scikit-learn microservice with dynamic micro-batching, Prometheus metrics, and Docker.",
-      "url": "https://github.com/AbdullahSattorovv/fastapi_learning"
+      "url": "https://github.com/AbdullahSattorovv/fastapi_learning",
+      "area": "Inference"
     },
     {
       "cover": "/portfolio/neuroevolution.svg",
       "title": "NEAT Neuroevolution Flappy Bird",
       "description": "Modular NEAT evolutionary RL environment with headless training, deterministic evaluation, replay, and procedural rendering.",
-      "url": "https://github.com/AbdullahSattorovv/AI-trained-Game"
+      "url": "https://github.com/AbdullahSattorovv/AI-trained-Game",
+      "area": "Simulation"
     },
     {
       "cover": "/portfolio/autonomous-simulation.svg",
       "title": "Self-Driving Car Neural Simulation",
       "description": "Browser-based 2D autonomous driving simulator using ray-casting sensors and feedforward neural networks.",
-      "url": "https://github.com/AbdullahSattorovv/SelfDrivingCar"
+      "url": "https://github.com/AbdullahSattorovv/SelfDrivingCar",
+      "area": "Simulation"
     }
   ]
 }
