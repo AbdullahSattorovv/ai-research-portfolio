@@ -86,7 +86,7 @@ const Sidebar = () => {
         </li>
         <li>
           <a
-            href="https://github.com/Abdullah6446469"
+            href="https://github.com/AbdullahSattorovv"
             target="_blank"
             rel="noreferrer"
           >
