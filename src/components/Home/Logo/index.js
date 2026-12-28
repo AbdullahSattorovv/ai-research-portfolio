@@ -1,43 +1,28 @@
-import { useEffect, useRef } from 'react';
-import gsap from 'gsap';
-import LogoS from '../../../assets/images/logo-icon3.png';
 import './index.scss';
 
-const Logo = () => {
-  const bgRef = useRef(null);
-  const solidLogoRef = useRef(null);
+const layers = [3, 5, 5, 2];
+const nodes = layers.map((n, l) =>
+  Array.from({ length: n }, (_, i) => ({ x: 40 + l * 107, y: 200 + (i - (n - 1) / 2) * 70 }))
+);
+const edges = nodes.slice(1).flatMap((layer, l) =>
+  nodes[l].flatMap((a) => layer.map((b) => ({ a, b, l })))
+);
 
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      gsap.to(bgRef.current, {
-        duration: 1,
-        opacity: 1,
-      });
-
-      gsap.fromTo(
-        solidLogoRef.current,
-        { opacity: 0 },
-        {
-          opacity: 1,
-          delay: 1.5,
-          duration: 2,
-        }
-      );
-    }, bgRef);
-
-    return () => ctx.revert();
-  }, []);
-
-  return (
-    <div className="logo-container" ref={bgRef}>
-      <img
-        className="solid-logo"
-        ref={solidLogoRef}
-        src={LogoS}
-        alt="Abdullah Sattorov ML Engineer emblem"
-      />
-    </div>
-  );
-};
+const Logo = () => (
+  <div className="logo-container">
+    <svg className="neural-net" viewBox="0 0 400 400" role="img" aria-label="Animated neural network">
+      {edges.map(({ a, b, l }, i) => (
+        <line key={i} x1={a.x} y1={a.y} x2={b.x} y2={b.y}
+          style={{ animationDelay: `${l * 0.4 + (i % 5) * 0.15}s` }} />
+      ))}
+      {nodes.flatMap((layer, l) =>
+        layer.map((p, i) => (
+          <circle key={`${l}-${i}`} cx={p.x} cy={p.y} r="11"
+            style={{ animationDelay: `${l * 0.4}s` }} />
+        ))
+      )}
+    </svg>
+  </div>
+);
 
 export default Logo;

@@ -10,15 +10,11 @@ import {
   faTelegram, 
 } from '@fortawesome/free-brands-svg-icons'
 import {
-  faHome,
-  faUser,
-  faEnvelope,
-  faSuitcase,
   faBars,
   faClose,
-  faFlask,
 } from '@fortawesome/free-solid-svg-icons'
 import { Link, NavLink } from 'react-router-dom'
+import { Home, UserRound, FolderKanban, FlaskConical, Mail } from 'lucide-react'
 
 const Sidebar = () => {
   const [showNav, setShowNav] = useState(false);
@@ -39,7 +35,7 @@ const Sidebar = () => {
           to="/"
           aria-label="Home page"
           onClick={() => setShowNav(false)}>
-          <FontAwesomeIcon icon={faHome} color="#8b9bb8" />
+          <Home className="nav-icon icon-House" aria-hidden="true" />
         </NavLink>
         <NavLink 
           activeclassname="active"
@@ -47,7 +43,7 @@ const Sidebar = () => {
           to="/about"
           aria-label="About page"
           onClick={() => setShowNav(false)}>
-          <FontAwesomeIcon icon={faUser} color="#8b9bb8" />
+          <UserRound className="nav-icon icon-UserRound" aria-hidden="true" />
         </NavLink>
         <NavLink
           activeclassname="active"
@@ -56,10 +52,10 @@ const Sidebar = () => {
           aria-label="Portfolio page"
           onClick={() => setShowNav(false)}
         >
-          <FontAwesomeIcon icon={faSuitcase} color="#8b9bb8" />
+          <FolderKanban className="nav-icon icon-FolderKanban" aria-hidden="true" />
         </NavLink>
         <NavLink className="lab-link" to="/lab" aria-label="AI Lab" onClick={() => setShowNav(false)}>
-          <FontAwesomeIcon icon={faFlask} color="#8b9bb8" />
+          <FlaskConical className="nav-icon icon-FlaskConical" aria-hidden="true" />
         </NavLink>
         <NavLink
           activeclassname="active"
@@ -68,7 +64,7 @@ const Sidebar = () => {
           aria-label="Contact page"
           onClick={() => setShowNav(false)}
         >
-          <FontAwesomeIcon icon={faEnvelope} color="#8b9bb8" />
+          <Mail className="nav-icon icon-Mail" aria-hidden="true" />
         </NavLink>
         <FontAwesomeIcon 
           onClick={() => setShowNav(false)}

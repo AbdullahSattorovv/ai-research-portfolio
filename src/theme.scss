@@ -25,3 +25,35 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .container.portfolio-page .image-box { flex-basis: 100%; max-width: 100%; height: 300px; }
 }
 @media (prefers-reduced-motion: reduce) { .cubespinner { animation: none; } }
+
+/* Animated icons */
+.nav-bar nav a {
+  .nav-icon { width: 24px; height: 24px; vertical-align: middle; transition: transform 0.25s, color 0.25s; }
+  &:hover svg.nav-icon, &.active svg.nav-icon { opacity: 1; color: #4fd1c5; }
+  &.active .nav-icon *, &:hover .nav-icon *, &:focus-visible .nav-icon * { stroke-dasharray: 90; animation: draw 0.9s ease; }
+  &:hover .icon-House { transform: translateY(-3px); }
+  &:hover .icon-UserRound { transform: scale(1.18); }
+  &:hover .icon-FolderKanban { transform: rotate(-8deg) scale(1.1); }
+  &:hover .icon-FlaskConical { animation: shake 0.6s ease; }
+  &:hover .icon-Mail { transform: translateX(3px) rotate(8deg); }
+}
+.nav-bar ul li a .anchor-icon { transition: transform 0.25s, color 0.25s; }
+.nav-bar ul li a:hover .anchor-icon { color: #4fd1c5; transform: translateY(-3px) scale(1.25); }
+@media screen and (min-width: 1201px) {
+  .nav-bar nav a::after { bottom: -3px; font-size: 8px; letter-spacing: 1px; }
+  .nav-bar nav a:hover .nav-icon { margin-bottom: 8px; }
+}
+.neural-net {
+  width: 100%; height: 100%;
+  line { stroke: #4fd1c5; stroke-width: 1.2; opacity: 0.35; stroke-dasharray: 8 10; animation: flow 1.8s linear infinite; }
+  circle { fill: #0b1426; stroke: #4fd1c5; stroke-width: 3; animation: fire 2.4s ease-in-out infinite; }
+}
+.cubespinner div { border-color: #4fd1c5; background: rgba(22, 36, 63, 0.85); box-shadow: 0 0 24px rgba(79, 209, 197, 0.35); }
+@keyframes draw { from { stroke-dashoffset: 90; } to { stroke-dashoffset: 0; } }
+@keyframes shake { 25% { transform: rotate(-14deg); } 75% { transform: rotate(14deg); } }
+@keyframes flow { to { stroke-dashoffset: -36; } }
+@keyframes fire { 50% { fill: #4fd1c5; } }
+@media (prefers-reduced-motion: reduce) {
+  .neural-net line, .neural-net circle, .nav-bar nav a .nav-icon, .nav-bar nav a .nav-icon * { animation: none !important; }
+}
+.logo-container { opacity: 1; animation: fadeIn 1.5s both; }
