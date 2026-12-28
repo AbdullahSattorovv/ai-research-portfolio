@@ -35,6 +35,15 @@ textarea { min-height:140px; }
 footer { border-top:1px solid var(--line); gap:24px; margin-top:48px; }
 :focus-visible { outline:2px solid var(--amber); outline-offset:2px; }
 
+.findings { margin-top:72px; }
+.findings > h2 { font-size:1.8rem; }
+.findings article { display:grid; grid-template-columns:1fr 2fr; gap:8px 40px; border-top:1px solid var(--line); padding:20px 0; }
+.findings h3 { margin:0; font-size:1.1rem; line-height:1.4; }
+.findings p { margin:0 0 6px; }
+.findings .result { color:var(--ink); font-size:1.1rem; }
+.filters { margin-top:14px; }
+@media (max-width:760px) { .findings article { grid-template-columns:1fr; } }
+
 /* Icons redraw their strokes and move in a way that suits each one */
 .icon { width:19px; height:19px; transition:transform .25s; }
 .big { width:34px; height:34px; color:var(--blue); }

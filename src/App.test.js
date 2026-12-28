@@ -62,3 +62,15 @@ test('project search matches partial words', () => {
   expect(screen.getByText(/MedicalAI/)).toBeInTheDocument();
   expect(screen.queryByText(/Flappy/)).not.toBeInTheDocument();
 });
+
+test('home shows measured findings', () => {
+  render(<MemoryRouter><App /></MemoryRouter>);
+  expect(screen.getByRole('heading', { name: /what my experiments showed/i })).toBeInTheDocument();
+});
+
+test('area filter narrows the project list', () => {
+  render(<MemoryRouter initialEntries={['/portfolio']}><App /></MemoryRouter>);
+  fireEvent.click(screen.getByRole('button', { name: 'Inference' }));
+  expect(screen.getByText(/FastAPI ML Inference/)).toBeInTheDocument();
+  expect(screen.queryByText(/Flappy/)).not.toBeInTheDocument();
+});
