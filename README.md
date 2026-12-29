@@ -11,10 +11,11 @@ Personal React portfolio application for **Abdullah Sattorov** (ML Engineer & AI
 - **Live training playground**: a small neural network written from scratch learns a 2D decision boundary in the browser.
 
 - **AI Lab (`/lab`)**: temperature scaling and split conformal prediction on synthetic data.
-- **Project search**: BM25 ranking in the browser.
+- **Question-style project search**: BM25 retrieval in the browser.
+- **Key findings**: measured results taken from each project README.
 
 - **Home & About Routes**: Animated introduction and ML/AI engineering background.
-- **Portfolio Showcase (`/portfolio`)**: Dynamic project cards loaded from `src/data/portfolio.json` linking directly to ML/AI repositories.
+- **Portfolio Showcase (`/portfolio`)**: Project list with results, loaded from `src/data/portfolio.json` linking directly to ML/AI repositories.
 - **Contact Form (`/contact`)**: Supports EmailJS when `REACT_APP_EMAILJS_*` environment variables are configured, with automatic `mailto:` fallback.
 
 ## Local Development

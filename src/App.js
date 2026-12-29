@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Routes, Route, NavLink, Link, useLocation } from 'react-router-dom';
-import { BrainCircuit, UserRound, FolderGit2, FlaskConical, Send, Github, Linkedin, Youtube, MessageCircle } from 'lucide-react';
+import { Github, Linkedin, Youtube, MessageCircle } from 'lucide-react';
 import Home from './pages/Home';
 import About from './pages/About';
 import Portfolio from './pages/Portfolio';
@@ -8,7 +8,7 @@ import Lab from './pages/Lab';
 import Contact from './pages/Contact';
 import './App.css';
 
-const pages = [['/about', 'About', UserRound], ['/portfolio', 'Projects', FolderGit2], ['/lab', 'AI lab', FlaskConical], ['/contact', 'Contact', Send]];
+const pages = [['/portfolio', 'Projects'], ['/lab', 'AI lab'], ['/about', 'About'], ['/contact', 'Contact']];
 const social = [
   ['GitHub', 'https://github.com/AbdullahSattorovv', Github],
   ['LinkedIn', 'https://www.linkedin.com/in/abdullah-s-97ba17285', Linkedin],
@@ -22,11 +22,9 @@ export default function App() {
   return (
     <>
       <header>
-        <Link to="/" className="brand"><BrainCircuit className="icon" />Abdullah Sattorov</Link>
+        <Link to="/" className="brand">Abdullah Sattorov</Link>
         <nav>
-          {pages.map(([to, label, Icon]) => (
-            <NavLink key={to} to={to}><Icon className={`icon i-${to.slice(1)}`} aria-hidden="true" /><span>{label}</span></NavLink>
-          ))}
+          {pages.map(([to, label]) => <NavLink key={to} to={to}>{label}</NavLink>)}
         </nav>
       </header>
       <main key={pathname}>

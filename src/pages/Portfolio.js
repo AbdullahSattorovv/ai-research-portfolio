@@ -1,7 +1,9 @@
 import { useState } from 'react';
-import { ExternalLink, Github } from 'lucide-react';
 import data from '../data/portfolio.json';
 import { search } from '../lib/search';
+import ProjectCard from './ProjectCard';
+
+const examples = ['How do you handle uncertainty?', 'Reinforcement learning', 'Robustness to noise', 'Computer vision'];
 
 export default function Portfolio() {
   const [query, setQuery] = useState('');
@@ -9,21 +11,13 @@ export default function Portfolio() {
   return (
     <>
       <h1>Projects</h1>
-      <input type="search" aria-label="Search projects" placeholder="Search projects: try calibration or CNN" value={query} onChange={(e) => setQuery(e.target.value)} />
-      {projects.length === 0 && <p>No project matches that search. Try a shorter word.</p>}
-      <div className="grid">
-        {projects.map((p) => (
-          <article className="card" key={p.url}>
-            <img src={process.env.PUBLIC_URL + p.cover} alt={p.title} />
-            <h2>{p.title}</h2>
-            <p>{p.description}</p>
-            <div className="actions">
-              <a href={p.url} target="_blank" rel="noreferrer"><Github className="icon" aria-hidden="true" />Code</a>
-              {p.demo && <a href={p.demo} target="_blank" rel="noreferrer"><ExternalLink className="icon" aria-hidden="true" />Live demo</a>}
-            </div>
-          </article>
-        ))}
+      <p className="lead">Ask a question or type a topic. Projects are ranked in your browser with BM25 retrieval.</p>
+      <input type="search" aria-label="Search projects" placeholder="Which project deals with data drift?" value={query} onChange={(e) => setQuery(e.target.value)} />
+      <div className="controls">
+        {examples.map((q) => <button key={q} aria-pressed={q === query} onClick={() => setQuery(q)}>{q}</button>)}
       </div>
+      <p role="status">{projects.length === 0 ? 'No project matches that. Try a topic such as calibration.' : `Showing ${projects.length} of ${data.portfolio.length} projects`}</p>
+      {projects.map((p) => <ProjectCard key={p.url} p={p} />)}
     </>
   );
 }

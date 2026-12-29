@@ -1,48 +1,59 @@
 {
   "portfolio": [
     {
-      "cover": "/portfolio/shift.svg",
-      "title": "shiftwatch: Dataset Shift Detection",
+      "title": "MedicalAI: calibrated clinical ML",
+      "description": "Risk model with calibrated probabilities, conformal referral and a FastAPI endpoint.",
+      "result": "Logistic regression beat the neural network on mean Brier score and was selected in 26 of 30 splits.",
+      "tags": "calibration uncertainty conformal medical healthcare fastapi inference deployment",
+      "url": "https://github.com/AbdullahSattorovv/MedicalAI",
+      "demo": "https://abdullahsattorovv.github.io/MedicalAI/"
+    },
+    {
+      "title": "shiftwatch: dataset shift detection",
       "description": "Drift detectors and label-free accuracy estimation with a reproducible benchmark.",
+      "result": "The PSI detector at threshold 0.2 raised an alarm on every run with no shift.",
+      "tags": "monitoring drift production mlops reliability",
       "url": "https://github.com/AbdullahSattorovv/shiftwatch"
     },
     {
-      "cover": "/portfolio/handwriting.svg",
-      "title": "AI Handwriting Calculator",
-      "description": "CNN written in NumPy reads a handwritten sum in the browser. 98.59% on MNIST test digits.",
-      "url": "https://github.com/AbdullahSattorovv/ai-handwriting-calculator",
-      "demo": "https://abdullahsattorovv.github.io/ai-handwriting-calculator/"
+      "title": "Self-driving car neuroevolution",
+      "description": "2D driving agent that steers from ray-cast sensors, with a robustness study.",
+      "result": "Success fell from 98.0% with clean sensors to 14.2% with 0.10 sensor noise.",
+      "tags": "robustness simulation genetic neural",
+      "url": "https://github.com/AbdullahSattorovv/ai-driver",
+      "demo": "https://abdullahsattorovv.github.io/ai-driver/"
     },
     {
-      "cover": "/portfolio/rps.svg",
-      "title": "RPS Opponent Modeling",
-      "description": "An online-learning ensemble that adapts to your Rock Paper Scissors habits.",
+      "title": "Neuroevolution Lab",
+      "description": "Genetic algorithm and PPO learning the same game, compared in the browser.",
+      "result": "At a 180 px gap, training on random gaps solved 98–100% of courses, against 43–45% for a fixed gap.",
+      "tags": "reinforcement learning ppo evolution generalization",
+      "url": "https://github.com/AbdullahSattorovv/neuroevolution-lab",
+      "demo": "https://abdullahsattorovv.github.io/neuroevolution-lab/"
+    },
+    {
+      "title": "AlphaZero Tic-Tac-Toe",
+      "description": "Self-play policy-value network with tree search, scored against an exact solver.",
+      "result": "Picks an optimal move in 99.4% of positions with search. An untrained network with search reaches 97.0%.",
+      "tags": "reinforcement learning mcts self-play numpy",
+      "url": "https://github.com/AbdullahSattorovv/alphazero-tictactoe",
+      "demo": "https://abdullahsattorovv.github.io/alphazero-tictactoe/"
+    },
+    {
+      "title": "RPS opponent modeling",
+      "description": "Online ensemble that adapts to your Rock Paper Scissors habits.",
+      "result": "Scores 0.775 per round against win-stay, lose-shift players. A frequency baseline scores 0.178.",
+      "tags": "online learning ensemble prediction",
       "url": "https://github.com/AbdullahSattorovv/rps-opponent-modeling",
       "demo": "https://abdullahsattorovv.github.io/rps-opponent-modeling/"
     },
     {
-      "cover": "/portfolio/medical-ai.svg",
-      "title": "MedicalAI — Calibrated Clinical ML",
-      "description": "Clinical tabular risk modeling with calibrated probabilities, subgroup performance audits, and a FastAPI inference endpoint.",
-      "url": "https://github.com/AbdullahSattorovv/MedicalAI"
-    },
-    {
-      "cover": "/portfolio/inference-service.svg",
-      "title": "FastAPI ML Inference Service",
-      "description": "Production-style async FastAPI + ONNX Runtime & scikit-learn microservice with dynamic micro-batching, Prometheus metrics, and Docker.",
-      "url": "https://github.com/AbdullahSattorovv/fastapi_learning"
-    },
-    {
-      "cover": "/portfolio/neuroevolution.svg",
-      "title": "NEAT Neuroevolution Flappy Bird",
-      "description": "Modular NEAT evolutionary RL environment with headless training, deterministic evaluation, replay, and procedural rendering.",
-      "url": "https://github.com/AbdullahSattorovv/AI-trained-Game"
-    },
-    {
-      "cover": "/portfolio/autonomous-simulation.svg",
-      "title": "Self-Driving Car Neural Simulation",
-      "description": "Browser-based 2D autonomous driving simulator using ray-casting sensors and feedforward neural networks.",
-      "url": "https://github.com/AbdullahSattorovv/SelfDrivingCar"
+      "title": "Handwriting calculator",
+      "description": "CNN written in NumPy that reads and solves handwritten sums in the browser.",
+      "result": "98.61% accuracy on MNIST test digits, with 0.0023 calibration error.",
+      "tags": "computer vision cnn deep learning mnist",
+      "url": "https://github.com/AbdullahSattorovv/ai-handwriting-calculator",
+      "demo": "https://abdullahsattorovv.github.io/ai-handwriting-calculator/"
     }
   ]
 }

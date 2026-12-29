@@ -1,8 +1,9 @@
 // Okapi BM25 ranking, entirely client-side.
-export const tokenize = (s) => (s.toLowerCase().match(/[a-z0-9]+/g) || []).filter((w) => w.length > 1);
+const STOP = new Set('a an and are can do does for has have how in is it me of on or show the to what which with you your work project projects about any'.split(' '));
+export const tokenize = (s) => (s.toLowerCase().match(/[a-z0-9]+/g) || []).filter((w) => w.length > 1 && !STOP.has(w));
 
 export function search(docs, query, k1 = 1.5, b = 0.75) {
-  const toks = docs.map((d) => tokenize([d.title, d.description].join(' ')));
+  const toks = docs.map((d) => tokenize([d.title, d.description, d.result, d.tags].join(' ')));
   const avg = toks.reduce((a, t) => a + t.length, 0) / docs.length;
   const terms = [...new Set(tokenize(query))];
   return docs

@@ -27,20 +27,8 @@ test('renders portfolio route with real ML projects', () => {
       <App />
     </MemoryRouter>
   );
-  expect(screen.getByText(/MedicalAI/i)).toBeInTheDocument();
-  expect(screen.getByText(/FastAPI ML Inference Service/i)).toBeInTheDocument();
-  expect(
-    screen.getByRole('img', { name: /MedicalAI — Calibrated Clinical ML/i })
-  ).toHaveAttribute('src', '/portfolio/medical-ai.svg');
-  expect(
-    screen.getByRole('img', { name: /FastAPI ML Inference Service/i })
-  ).toHaveAttribute('src', '/portfolio/inference-service.svg');
-  expect(
-    screen.getByRole('img', { name: /NEAT Neuroevolution Flappy Bird/i })
-  ).toHaveAttribute('src', '/portfolio/neuroevolution.svg');
-  expect(
-    screen.getByRole('img', { name: /Self-Driving Car Neural Simulation/i })
-  ).toHaveAttribute('src', '/portfolio/autonomous-simulation.svg');
+  expect(screen.getByRole('heading', { name: /MedicalAI/i })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /AlphaZero/i })).toBeInTheDocument();
 });
 
 test('AI lab renders live metrics', () => {
@@ -60,5 +48,11 @@ test('project search matches partial words', () => {
   );
   fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'calib' } });
   expect(screen.getByText(/MedicalAI/)).toBeInTheDocument();
-  expect(screen.queryByText(/Flappy/)).not.toBeInTheDocument();
+  expect(screen.queryByText(/Neuroevolution Lab/)).not.toBeInTheDocument();
+});
+
+test('project search answers a plain question', () => {
+  render(<MemoryRouter initialEntries={['/portfolio']}><App /></MemoryRouter>);
+  fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'Which project deals with data drift?' } });
+  expect(screen.getAllByRole('heading', { level: 3 })[0]).toHaveTextContent('shiftwatch');
 });
