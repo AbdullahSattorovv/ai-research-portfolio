@@ -13,6 +13,7 @@ export default function Home() {
           <p>I’m Abdullah Sattorov, an ML engineer and AI researcher. I build models, test how reliable they are, and show where they fail.</p>
           <div className="actions">
             <Link to="/portfolio" className="button">View selected work</Link>
+            <Link to="/ask" className="button ghost">Ask about my research</Link>
             <Link to="/match" className="button ghost">Match a job description</Link>
             <Link to="/contact" className="button ghost">Contact</Link>
           </div>

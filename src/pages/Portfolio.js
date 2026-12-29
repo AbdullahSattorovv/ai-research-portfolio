@@ -16,7 +16,7 @@ export default function Portfolio() {
       <p className="lead">Ask a question or type a topic. Projects are ranked in your browser with BM25 retrieval.</p>
       <input type="search" aria-label="Search projects" placeholder="Which project deals with data drift?" value={query} onChange={(e) => setQuery(e.target.value)} />
       <div className="controls" role="group" aria-label="Filter by area">
-        {['All', 'Reliability', 'Agents', 'Vision'].map((a) => <button key={a} aria-pressed={a === area} onClick={() => setArea(a)}>{a}</button>)}
+        {['All', 'Reliability', 'Interpretability', 'Agents', 'Vision'].map((a) => <button key={a} aria-pressed={a === area} onClick={() => setArea(a)}>{a}</button>)}
       </div>
       <div className="controls" role="group" aria-label="Example questions">
         {examples.map((q) => <button key={q} aria-pressed={q === query} onClick={() => setQuery(q)}>{q}</button>)}

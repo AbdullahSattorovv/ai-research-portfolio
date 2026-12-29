@@ -1,12 +1,12 @@
 {
   "portfolio": [
     {
-      "title": "MedicalAI: calibrated clinical ML",
-      "description": "Risk model with calibrated probabilities, conformal referral and a FastAPI endpoint.",
+      "title": "radiolens: calibrated clinical ML and imaging",
+      "description": "Calibrated clinical-risk benchmark, plus an in-browser medical image viewer with occlusion heatmaps (pretrained third-party models; not a medical device).",
       "result": "Logistic regression beat the neural network on mean Brier score and was selected in 26 of 30 splits.",
       "tags": "calibration uncertainty conformal medical healthcare fastapi inference deployment",
-      "url": "https://github.com/AbdullahSattorovv/MedicalAI",
-      "demo": "https://abdullahsattorovv.github.io/MedicalAI/",
+      "url": "https://github.com/AbdullahSattorovv/radiolens",
+      "demo": "https://abdullahsattorovv.github.io/radiolens/",
       "area": "Reliability"
     },
     {
@@ -16,6 +16,15 @@
       "tags": "monitoring drift production mlops reliability",
       "url": "https://github.com/AbdullahSattorovv/shiftwatch",
       "area": "Reliability"
+    },
+    {
+      "title": "Gradient Lab: interpretability and AI course",
+      "description": "Seven interactive lessons with from-scratch code, including head ablation on a small transformer.",
+      "result": "Shift augmentation raised accuracy on shifted digits from 46.0% to 96.6%.",
+      "tags": "interpretability transformer attention backpropagation robustness education",
+      "url": "https://github.com/AbdullahSattorovv/gradient-lab",
+      "demo": "https://abdullahsattorovv.github.io/gradient-lab/",
+      "area": "Interpretability"
     },
     {
       "title": "Self-driving car neuroevolution",

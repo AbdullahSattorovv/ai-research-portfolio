@@ -7,10 +7,11 @@ import Portfolio from './pages/Portfolio';
 import Match from './pages/Match';
 import Lab from './pages/Lab';
 import Contact from './pages/Contact';
+import Ask from './pages/Ask';
 import Palette from './pages/Palette';
 import './App.css';
 
-const pages = [['/portfolio', 'Projects'], ['/match', 'Job match'], ['/lab', 'AI lab'], ['/about', 'About'], ['/contact', 'Contact']];
+const pages = [['/portfolio', 'Projects'], ['/ask', 'Ask AI'], ['/match', 'Job match'], ['/lab', 'AI lab'], ['/about', 'About'], ['/contact', 'Contact']];
 const social = [
   ['GitHub', 'https://github.com/AbdullahSattorovv', Github],
   ['LinkedIn', 'https://www.linkedin.com/in/abdullah-s-97ba17285', Linkedin],
@@ -23,6 +24,7 @@ export default function App() {
   useEffect(() => { document.documentElement.scrollTop = 0; }, [pathname]);
   return (
     <>
+      <div className="progress" aria-hidden="true" />
       <header>
         <Link to="/" className="brand">Abdullah Sattorov</Link>
         <nav>
@@ -35,6 +37,7 @@ export default function App() {
           <Route index element={<Home />} />
           <Route path="about" element={<About />} />
           <Route path="portfolio" element={<Portfolio />} />
+          <Route path="ask" element={<Ask />} />
           <Route path="match" element={<Match />} />
           <Route path="lab" element={<Lab />} />
           <Route path="contact" element={<Contact />} />
