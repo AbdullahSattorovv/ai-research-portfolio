@@ -7,6 +7,7 @@ import Portfolio from './pages/Portfolio';
 import Match from './pages/Match';
 import Lab from './pages/Lab';
 import Contact from './pages/Contact';
+import Palette from './pages/Palette';
 import './App.css';
 
 const pages = [['/portfolio', 'Projects'], ['/match', 'Job match'], ['/lab', 'AI lab'], ['/about', 'About'], ['/contact', 'Contact']];
@@ -27,6 +28,7 @@ export default function App() {
         <nav>
           {pages.map(([to, label]) => <NavLink key={to} to={to}>{label}</NavLink>)}
         </nav>
+        <Palette />
       </header>
       <main key={pathname}>
         <Routes>

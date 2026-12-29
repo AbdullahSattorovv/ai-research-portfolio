@@ -62,3 +62,16 @@ test('job match ranks relevant projects for a description', () => {
   fireEvent.change(screen.getByRole('textbox'), { target: { value: 'Monitor data drift in production' } });
   expect(screen.getAllByRole('heading', { level: 3 })[0]).toHaveTextContent('shiftwatch');
 });
+
+test('area filter narrows the project list', () => {
+  render(<MemoryRouter initialEntries={['/portfolio']}><App /></MemoryRouter>);
+  fireEvent.click(screen.getByRole('button', { name: 'Vision' }));
+  expect(screen.getByText('Showing 1 of 7 projects')).toBeInTheDocument();
+});
+
+test('Ctrl+K opens the palette and finds a project by topic', () => {
+  render(<MemoryRouter><App /></MemoryRouter>);
+  fireEvent.keyDown(window, { key: 'k', ctrlKey: true });
+  fireEvent.change(screen.getByRole('textbox', { name: 'Topic' }), { target: { value: 'drift' } });
+  expect(screen.getByRole('link', { name: /shiftwatch/i })).toBeInTheDocument();
+});

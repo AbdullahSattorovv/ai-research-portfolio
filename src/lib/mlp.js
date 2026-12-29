@@ -59,3 +59,10 @@ export function trainEpoch(net, data, lr = 0.03, momentum = 0.9) {
 
 export const accuracy = (net, data) =>
   data.filter((d) => (predict(net, d.x) > 0.5) === (d.y === 1)).length / data.length;
+
+// Mean binary cross-entropy, clipped so a confident mistake stays finite.
+export const loss = (net, data) =>
+  data.reduce((sum, { x, y }) => {
+    const p = Math.min(1 - 1e-7, Math.max(1e-7, predict(net, x)));
+    return sum - (y ? Math.log(p) : Math.log(1 - p));
+  }, 0) / data.length;

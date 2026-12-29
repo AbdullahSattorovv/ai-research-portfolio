@@ -8,7 +8,9 @@ Personal React portfolio application for **Abdullah Sattorov** (ML Engineer & AI
 
 ## Features
 
-- **Live training playground**: a small neural network written from scratch learns a 2D decision boundary in the browser.
+- **Live training instrument**: a network written from scratch trains in the browser, showing its decision boundary, weights and loss curve. Click to add training points.
+- **Findings charts**: measured results shown next to their baseline or comparison.
+- **Command palette** (`Ctrl/Cmd+K`): find a project by topic from any page.
 
 - **AI Lab (`/lab`)**: temperature scaling and split conformal prediction on synthetic data.
 - **Job match (`/match`)**: paste a job description to rank projects by BM25 keyword retrieval, with matched words shown. Runs entirely in the browser.

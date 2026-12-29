@@ -6,14 +6,16 @@
       "result": "Logistic regression beat the neural network on mean Brier score and was selected in 26 of 30 splits.",
       "tags": "calibration uncertainty conformal medical healthcare fastapi inference deployment",
       "url": "https://github.com/AbdullahSattorovv/MedicalAI",
-      "demo": "https://abdullahsattorovv.github.io/MedicalAI/"
+      "demo": "https://abdullahsattorovv.github.io/MedicalAI/",
+      "area": "Reliability"
     },
     {
       "title": "shiftwatch: dataset shift detection",
       "description": "Drift detectors and label-free accuracy estimation with a reproducible benchmark.",
       "result": "The PSI detector at threshold 0.2 raised an alarm on every run with no shift.",
       "tags": "monitoring drift production mlops reliability",
-      "url": "https://github.com/AbdullahSattorovv/shiftwatch"
+      "url": "https://github.com/AbdullahSattorovv/shiftwatch",
+      "area": "Reliability"
     },
     {
       "title": "Self-driving car neuroevolution",
@@ -21,7 +23,24 @@
       "result": "Success fell from 98.0% with clean sensors to 14.2% with 0.10 sensor noise.",
       "tags": "robustness simulation genetic neural",
       "url": "https://github.com/AbdullahSattorovv/ai-driver",
-      "demo": "https://abdullahsattorovv.github.io/ai-driver/"
+      "demo": "https://abdullahsattorovv.github.io/ai-driver/",
+      "area": "Agents",
+      "chart": {
+        "question": "Does a driving policy survive noisy sensors?",
+        "max": 100,
+        "bars": [
+          {
+            "label": "Clean sensors",
+            "value": 98,
+            "text": "98.0%"
+          },
+          {
+            "label": "Noise 0.10",
+            "value": 14.2,
+            "text": "14.2%"
+          }
+        ]
+      }
     },
     {
       "title": "Neuroevolution Lab",
@@ -29,7 +48,24 @@
       "result": "At a 180 px gap, training on random gaps solved 98–100% of courses, against 43–45% for a fixed gap.",
       "tags": "reinforcement learning ppo evolution generalization",
       "url": "https://github.com/AbdullahSattorovv/neuroevolution-lab",
-      "demo": "https://abdullahsattorovv.github.io/neuroevolution-lab/"
+      "demo": "https://abdullahsattorovv.github.io/neuroevolution-lab/",
+      "area": "Agents",
+      "chart": {
+        "question": "Does training variety improve generalization?",
+        "max": 100,
+        "bars": [
+          {
+            "label": "Random gaps",
+            "value": 98,
+            "text": "98–100%"
+          },
+          {
+            "label": "Fixed gap",
+            "value": 43,
+            "text": "43–45%"
+          }
+        ]
+      }
     },
     {
       "title": "AlphaZero Tic-Tac-Toe",
@@ -37,7 +73,24 @@
       "result": "Picks an optimal move in 99.4% of positions with search. An untrained network with search reaches 97.0%.",
       "tags": "reinforcement learning mcts self-play numpy",
       "url": "https://github.com/AbdullahSattorovv/alphazero-tictactoe",
-      "demo": "https://abdullahsattorovv.github.io/alphazero-tictactoe/"
+      "demo": "https://abdullahsattorovv.github.io/alphazero-tictactoe/",
+      "area": "Agents",
+      "chart": {
+        "question": "How much does self-play training add to search?",
+        "max": 100,
+        "bars": [
+          {
+            "label": "Trained + search",
+            "value": 99.4,
+            "text": "99.4%"
+          },
+          {
+            "label": "Untrained + search",
+            "value": 97,
+            "text": "97.0%"
+          }
+        ]
+      }
     },
     {
       "title": "RPS opponent modeling",
@@ -45,7 +98,24 @@
       "result": "Scores 0.775 per round against win-stay, lose-shift players. A frequency baseline scores 0.178.",
       "tags": "online learning ensemble prediction",
       "url": "https://github.com/AbdullahSattorovv/rps-opponent-modeling",
-      "demo": "https://abdullahsattorovv.github.io/rps-opponent-modeling/"
+      "demo": "https://abdullahsattorovv.github.io/rps-opponent-modeling/",
+      "area": "Agents",
+      "chart": {
+        "question": "Does adapting to the opponent pay off?",
+        "max": 1,
+        "bars": [
+          {
+            "label": "Online ensemble",
+            "value": 0.775,
+            "text": "0.775"
+          },
+          {
+            "label": "Frequency baseline",
+            "value": 0.178,
+            "text": "0.178"
+          }
+        ]
+      }
     },
     {
       "title": "Handwriting calculator",
@@ -53,7 +123,8 @@
       "result": "98.61% accuracy on MNIST test digits, with 0.0023 calibration error.",
       "tags": "computer vision cnn deep learning mnist",
       "url": "https://github.com/AbdullahSattorovv/ai-handwriting-calculator",
-      "demo": "https://abdullahsattorovv.github.io/ai-handwriting-calculator/"
+      "demo": "https://abdullahsattorovv.github.io/ai-handwriting-calculator/",
+      "area": "Vision"
     }
   ]
 }
