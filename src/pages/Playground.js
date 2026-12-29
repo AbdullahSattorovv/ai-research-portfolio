@@ -54,7 +54,7 @@ export default function Playground() {
   return (
     <figure className="playground">
       <canvas ref={canvas} width="400" height="400" role="img" aria-label="Decision boundary of a neural network during training" />
-      <figcaption>A 2-8-8-1 neural network training in your browser. Epoch {stats.epoch}, accuracy {(stats.acc * 100).toFixed(1)}%.</figcaption>
+      <figcaption>Live demo: a small neural network learns to separate blue points from orange ones. The shading shows its current prediction. Epoch {stats.epoch}, accuracy {(stats.acc * 100).toFixed(1)}%.</figcaption>
       <div className="controls">
         {['spiral', 'rings', 'quadrants'].map((k) => (
           <button key={k} aria-pressed={k === kind} onClick={() => setKind(k)}>{k}</button>

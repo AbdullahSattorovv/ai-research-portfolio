@@ -11,6 +11,7 @@ Personal React portfolio application for **Abdullah Sattorov** (ML Engineer & AI
 - **Live training playground**: a small neural network written from scratch learns a 2D decision boundary in the browser.
 
 - **AI Lab (`/lab`)**: temperature scaling and split conformal prediction on synthetic data.
+- **Job match (`/match`)**: paste a job description to rank projects by BM25 keyword retrieval, with matched words shown. Runs entirely in the browser.
 - **Question-style project search**: BM25 retrieval in the browser.
 - **Key findings**: measured results taken from each project README.
 

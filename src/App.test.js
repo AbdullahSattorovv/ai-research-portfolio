@@ -56,3 +56,9 @@ test('project search answers a plain question', () => {
   fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'Which project deals with data drift?' } });
   expect(screen.getAllByRole('heading', { level: 3 })[0]).toHaveTextContent('shiftwatch');
 });
+
+test('job match ranks relevant projects for a description', () => {
+  render(<MemoryRouter initialEntries={['/match']}><App /></MemoryRouter>);
+  fireEvent.change(screen.getByRole('textbox'), { target: { value: 'Monitor data drift in production' } });
+  expect(screen.getAllByRole('heading', { level: 3 })[0]).toHaveTextContent('shiftwatch');
+});

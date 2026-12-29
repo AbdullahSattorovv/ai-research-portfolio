@@ -4,11 +4,12 @@ import { Github, Linkedin, Youtube, MessageCircle } from 'lucide-react';
 import Home from './pages/Home';
 import About from './pages/About';
 import Portfolio from './pages/Portfolio';
+import Match from './pages/Match';
 import Lab from './pages/Lab';
 import Contact from './pages/Contact';
 import './App.css';
 
-const pages = [['/portfolio', 'Projects'], ['/lab', 'AI lab'], ['/about', 'About'], ['/contact', 'Contact']];
+const pages = [['/portfolio', 'Projects'], ['/match', 'Job match'], ['/lab', 'AI lab'], ['/about', 'About'], ['/contact', 'Contact']];
 const social = [
   ['GitHub', 'https://github.com/AbdullahSattorovv', Github],
   ['LinkedIn', 'https://www.linkedin.com/in/abdullah-s-97ba17285', Linkedin],
@@ -32,6 +33,7 @@ export default function App() {
           <Route index element={<Home />} />
           <Route path="about" element={<About />} />
           <Route path="portfolio" element={<Portfolio />} />
+          <Route path="match" element={<Match />} />
           <Route path="lab" element={<Lab />} />
           <Route path="contact" element={<Contact />} />
           <Route path="*" element={<Home />} />
